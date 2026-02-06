@@ -1,0 +1,28 @@
+C:\Users\elmohandes\source\repos\FileAnalyzerProject\FileAnalyzerProject\bin\Debug\net8.0\FileAnalyzerProject.exe
+C:\Users\elmohandes\source\repos\FileAnalyzerProject\FileAnalyzerProject\bin\Debug\net8.0\FileAnalyzerProject.deps.json
+C:\Users\elmohandes\source\repos\FileAnalyzerProject\FileAnalyzerProject\bin\Debug\net8.0\FileAnalyzerProject.runtimeconfig.json
+C:\Users\elmohandes\source\repos\FileAnalyzerProject\FileAnalyzerProject\bin\Debug\net8.0\FileAnalyzerProject.dll
+C:\Users\elmohandes\source\repos\FileAnalyzerProject\FileAnalyzerProject\bin\Debug\net8.0\FileAnalyzerProject.pdb
+C:\Users\elmohandes\source\repos\FileAnalyzerProject\FileAnalyzerProject\obj\Debug\net8.0\FileAnalyzerProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\elmohandes\source\repos\FileAnalyzerProject\FileAnalyzerProject\obj\Debug\net8.0\FileAnalyzerProject.AssemblyInfoInputs.cache
+C:\Users\elmohandes\source\repos\FileAnalyzerProject\FileAnalyzerProject\obj\Debug\net8.0\FileAnalyzerProject.AssemblyInfo.cs
+C:\Users\elmohandes\source\repos\FileAnalyzerProject\FileAnalyzerProject\obj\Debug\net8.0\FileAnalyzerProject.csproj.CoreCompileInputs.cache
+C:\Users\elmohandes\source\repos\FileAnalyzerProject\FileAnalyzerProject\obj\Debug\net8.0\FileAnalyzerProject.dll
+C:\Users\elmohandes\source\repos\FileAnalyzerProject\FileAnalyzerProject\obj\Debug\net8.0\refint\FileAnalyzerProject.dll
+C:\Users\elmohandes\source\repos\FileAnalyzerProject\FileAnalyzerProject\obj\Debug\net8.0\FileAnalyzerProject.pdb
+C:\Users\elmohandes\source\repos\FileAnalyzerProject\FileAnalyzerProject\obj\Debug\net8.0\FileAnalyzerProject.genruntimeconfig.cache
+C:\Users\elmohandes\source\repos\FileAnalyzerProject\FileAnalyzerProject\obj\Debug\net8.0\ref\FileAnalyzerProject.dll
+D:\my projects\FileAnalyzerProject\FileAnalyzerProject\bin\Debug\net8.0\FileAnalyzerProject.exe
+D:\my projects\FileAnalyzerProject\FileAnalyzerProject\bin\Debug\net8.0\FileAnalyzerProject.deps.json
+D:\my projects\FileAnalyzerProject\FileAnalyzerProject\bin\Debug\net8.0\FileAnalyzerProject.runtimeconfig.json
+D:\my projects\FileAnalyzerProject\FileAnalyzerProject\bin\Debug\net8.0\FileAnalyzerProject.dll
+D:\my projects\FileAnalyzerProject\FileAnalyzerProject\bin\Debug\net8.0\FileAnalyzerProject.pdb
+D:\my projects\FileAnalyzerProject\FileAnalyzerProject\obj\Debug\net8.0\FileAnalyzerProject.GeneratedMSBuildEditorConfig.editorconfig
+D:\my projects\FileAnalyzerProject\FileAnalyzerProject\obj\Debug\net8.0\FileAnalyzerProject.AssemblyInfoInputs.cache
+D:\my projects\FileAnalyzerProject\FileAnalyzerProject\obj\Debug\net8.0\FileAnalyzerProject.AssemblyInfo.cs
+D:\my projects\FileAnalyzerProject\FileAnalyzerProject\obj\Debug\net8.0\FileAnalyzerProject.csproj.CoreCompileInputs.cache
+D:\my projects\FileAnalyzerProject\FileAnalyzerProject\obj\Debug\net8.0\FileAnalyzerProject.dll
+D:\my projects\FileAnalyzerProject\FileAnalyzerProject\obj\Debug\net8.0\refint\FileAnalyzerProject.dll
+D:\my projects\FileAnalyzerProject\FileAnalyzerProject\obj\Debug\net8.0\FileAnalyzerProject.pdb
+D:\my projects\FileAnalyzerProject\FileAnalyzerProject\obj\Debug\net8.0\FileAnalyzerProject.genruntimeconfig.cache
+D:\my projects\FileAnalyzerProject\FileAnalyzerProject\obj\Debug\net8.0\ref\FileAnalyzerProject.dll
